@@ -1,0 +1,6 @@
+Cihaz: Kali test makinesi (kurgusal şirket) 
+IP adresi:10.0.2.15
+Gateway: 10.0.2.2
+Dinleyen Portlar: yok
+nslookup sonucu (example.com): 2606:4700:10::6814:179a
+Yorum: Kali makinesinde dinleyen port yok, bu yüzden dışarıdan bu makineye  bağlanılamaz. Gateway 10.0.2.2 üzerinden internete çıkabiliyor ve DNS sorgusu çalıştı.
